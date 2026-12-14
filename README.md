@@ -44,7 +44,7 @@ BlastHint reads the Block Blast board and tray through Android's screenshot API 
   <tr>
     <td align="center"><img src="docs/images/hint-plan.png" width="300" alt="A three-move plan with numbered rings and tray highlights"><br><sub>Three-move plan</sub></td>
     <td align="center"><img src="docs/images/combo.png" width="300" alt="A combo clear with the overlay rings still visible"><br><sub>Combo clear</sub></td>
-    <td align="center"><img src="docs/images/floating-button.png" width="300" alt="The floating HINT ON button over the game"><br><sub>Floating button</sub></td>
+    <td align="center"><img src="docs/images/floating-button.png" width="300" alt="The floating HINT OFF button over the game"><br><sub>Floating button (HINT OFF)</sub></td>
   </tr>
 </table>
 
