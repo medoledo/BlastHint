@@ -89,6 +89,16 @@ tray height. `miniCell` is the authoritative tray block pitch; values outside
 
 ## Screen reading
 
+### Theme and layout assumption
+
+The reader is tuned for Block Blast's **default theme/skin** in portrait, full
+screen, with default display size and font size and no colour-altering modes
+(Night Light, eye comfort/blue-light filter, extra dim, grayscale, colour
+correction/inversion). Custom themes and non-default display setups change the
+colours and geometry the thresholds rely on and are **not supported**. Threshold
+tuning is intended for device colour differences within the default look, not
+for adapting to other themes.
+
 ### Board
 
 - Estimate the board background from the median RGB at grid intersections and

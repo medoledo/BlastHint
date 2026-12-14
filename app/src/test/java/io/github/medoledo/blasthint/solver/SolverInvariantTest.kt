@@ -4,7 +4,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import kotlin.random.Random
 
-class ScratchReproTest {
+class SolverInvariantTest {
 
     private fun scenarioBoard(): Long {
         val rows = listOf(
@@ -65,7 +65,6 @@ class ScratchReproTest {
             for (streak in 0..2) {
                 val combo = Solver.ComboState(level, streak)
                 val result = Solver.solve(board, pieces, combo)
-                println("combo=$level/$streak moves=${result?.moves}")
                 assertLegal(board, pieces, result)
             }
         }

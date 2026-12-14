@@ -4,6 +4,22 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-14
+
+### Added
+
+- In-app **Supported setup — read first** section: use Block Blast's default theme
+  only; Play Protect and restricted-settings guidance; battery/auto-start advice;
+  colour-filter and display-scaling warnings.
+- README troubleshooting entries for Play Protect, custom themes, background
+  kills, colour-altering display modes, and unsupported device setups.
+
+### Changed
+
+- Clarified that custom Block Blast themes/skins are unsupported and break
+  board reading.
+- Calibration notes now say to restore default display/font settings first.
+
 ## [1.0.0] - 2026-12-14
 
 ### Added
