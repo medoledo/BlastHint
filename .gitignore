@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration and secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+play-*.json
+
+# Build outputs
+*.apk
+*.aab
+app/release/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local media working files
+docs/media-src/

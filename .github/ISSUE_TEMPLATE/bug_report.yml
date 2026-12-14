@@ -1,0 +1,101 @@
+name: Bug report
+description: Something is not working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Remove personal information from screenshots and
+        logs before posting. BlastHint is unofficial and never plays for you.
+
+  - type: input
+    id: version
+    attributes:
+      label: BlastHint version
+      description: The release tag you installed, for example v1.0.0.
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: Pixel 8, Galaxy S23, ...
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: Android 14 / API 34
+    validations:
+      required: true
+
+  - type: input
+    id: resolution
+    attributes:
+      label: Screen size and density
+      description: Output of `adb shell wm size` and `adb shell wm density`.
+      placeholder: 1080x2400, 420 dpi
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is affected?
+      options:
+        - Hint plan / solver
+        - Board or tray reading
+        - Calibration
+        - Overlay drawing or visibility
+        - Accessibility service / enabling
+        - Install or launch
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Block Blast
+        2. Tap HINT ON
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Attach `adb logcat -s BlastHint` while reproducing.
+      render: shell
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues first.
+          required: true
+        - label: I understand BlastHint is unofficial and never plays for me.
+          required: true
+        - label: I removed personal information from screenshots and logs.
+          required: true

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlastHint</string>
+    <string name="service_label">BlastHint</string>
+    <string name="service_summary">On-device move hints for Block Blast</string>
+    <string name="service_desc">BlastHint reads the Block Blast board and tray from your screen to show the best next moves as an overlay. Screenshots are processed entirely on this device and are never stored or sent anywhere. BlastHint never performs gestures or plays for you.</string>
+
+    <string name="main_title">BlastHint</string>
+    <string name="main_subtitle">Block Blast move hints — 100% on-device</string>
+    <string name="main_status_enabled">✓ Ready — BlastHint is enabled</string>
+    <string name="main_status_disabled">✗ BlastHint is not enabled yet</string>
+    <string name="open_settings">1. Enable BlastHint</string>
+    <string name="main_privacy">On-device only · no INTERNET permission · no auto-play</string>
+    <string name="main_hint">How to use:\n1. Tap the button above and enable BlastHint in Accessibility.\n2. Open Block Blast.\n3. Tap the floating HINT button — it will ask for 3 quick taps to learn the board.\n4. Tap HINT again whenever you want the next-move overlay.\n\nCombo rules: clear at least one line within every 3 placed pieces. Each clear in the chain raises the multiplier (max ×8); three non-clearing placements reset it. Clearing 2 lines in one move scores 4× and frees more space, so the solver builds those setups for the next tray.\n\nLong-press the floating button for Calibrate, Threshold tuning and the debug view.\n\nIf the board layout or theme changes, recalibrate. Some devices need Threshold tuning for reliable reads.\n\nAndroid 13+ sideloads: if the toggle is greyed out, open App info → ⋮ → Allow restricted settings first.</string>
+
+    <string name="calibration_step_1">Step 1 of 3 — Tap the very OUTER TOP-LEFT corner of the board</string>
+    <string name="calibration_step_2">Step 2 of 3 — Tap the very OUTER BOTTOM-RIGHT corner of the board</string>
+    <string name="calibration_step_3">Step 3 of 3 — Tap the CENTER of the MIDDLE piece in the yellow tray box</string>
+    <string name="calibration_cancel">✕ Cancel</string>
+    <string name="calibration_saved">Calibration saved — tap HINT to show moves</string>
+    <string name="calibration_invalid">Those taps don\'t look right — starting over</string>
+</resources>

@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest a useful addition that fits the project
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        BlastHint is intentionally hint-only and fully offline. Requests for
+        auto-play, gesture injection, or network features will be closed.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: I play on a tablet and ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / Android version (if relevant)
+      placeholder: Pixel 8, Android 14
+
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Project fit
+      options:
+        - label: This does not require network access.
+          required: true
+        - label: This does not require auto-play or gesture injection.
+          required: true
+        - label: This does not require game assets or game file modification.
+          required: true

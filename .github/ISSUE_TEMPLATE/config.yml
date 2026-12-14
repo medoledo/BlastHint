@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, tips and device profiles
+    url: https://github.com/medoledo/BlastHint/discussions
+    about: Ask questions, share calibration/tuning values, or discuss ideas.
